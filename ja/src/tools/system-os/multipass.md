@@ -12,10 +12,10 @@
 multipass set local.driver=qemu
 ```
 
-| Driver     | macOS | Windows | Linux | 説明                                                                                                                                |
-| ---------- | :---: | :-----: | :---: | ----------------------------------------------------------------------------------------------------------------------------------- |
-| qemu       |  ✅   |   ❌    |  ✅   | 汎用エミュレータです。macOS と Linux のデフォルトです。Apple Silicon では Apple の Hypervisor.framework をラップして使用します。    |
-| hyperv     |  ❌   |   ✅    |  ❌   | Windows 標準の Hyper-V を使用します。Windows のデフォルトです。Windows Pro 以上のエディションが必要です。                           |
+| Driver     | macOS | Windows | Linux | 説明                                                                                                                                   |
+| ---------- | :---: | :-----: | :---: | -------------------------------------------------------------------------------------------------------------------------------------- |
+| qemu       |  ✅   |   ❌    |  ✅   | 汎用エミュレータです。macOS と Linux のデフォルトです。Apple Silicon では Apple の Hypervisor.framework をラップして使用します。       |
+| hyperv     |  ❌   |   ✅    |  ❌   | Windows 標準の Hyper-V を使用します。Windows のデフォルトです。Windows Pro 以上のエディションが必要です。                              |
 | virtualbox |  ✅   |   ✅    |  ✅   | VirtualBox を別途インストールする必要があります。Apple Silicon (M1 以降) でのサポートは限定的で、VirtualBox のバージョンに依存します。 |
 
 ### Find images

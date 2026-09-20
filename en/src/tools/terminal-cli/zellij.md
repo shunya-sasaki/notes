@@ -12,7 +12,6 @@ brew install zellij
 
 ### Initialize config file
 
-
 Create `~/.config/zellij` directory, and run the following command to create a config file.
 
 ```sh

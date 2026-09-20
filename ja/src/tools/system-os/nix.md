@@ -139,7 +139,7 @@ with pkgs; [
   lazygit
   # communication tools
   slack
-  # Development tools 
+  # Development tools
   zellij
   direnv
   # fonts
@@ -214,12 +214,12 @@ _flake.nix_
 ニーズに応じて、Nixパッケージとhome-managerに適したリポジトリを選択することができます。
 以下は異なるバージョンのURLです。
 
-| Nix package                               | Home Manager                                    | 説明                                     |
-| ----------------------------------------- | ----------------------------------------------- | ---------------------------------------- |
-| github:nixos/nixpkgs/nixpkgs-unstable     | github:nix-community/home-manager               | Unstableバージョン                       |
-| github:nixos/nixpkgs/nixpkgs-25.11        | github:nix-community/home-manager/release-25.11 | LinuxとmacOS向けの安定版25.11            |
-| github:nixos/nixpkgs/nixpkgs-25.11-darwin | github:nix-community/home-manager/release-25.11 | macOS向けの安定版25.11                   |
-| github:nixos/nixpkgs/nixos-25.11          | github:nix-community/home-manager/release-25.11 | NixOS向けの安定版25.11                   |
+| Nix package                               | Home Manager                                    | 説明                          |
+| ----------------------------------------- | ----------------------------------------------- | ----------------------------- |
+| github:nixos/nixpkgs/nixpkgs-unstable     | github:nix-community/home-manager               | Unstableバージョン            |
+| github:nixos/nixpkgs/nixpkgs-25.11        | github:nix-community/home-manager/release-25.11 | LinuxとmacOS向けの安定版25.11 |
+| github:nixos/nixpkgs/nixpkgs-25.11-darwin | github:nix-community/home-manager/release-25.11 | macOS向けの安定版25.11        |
+| github:nixos/nixpkgs/nixos-25.11          | github:nix-community/home-manager/release-25.11 | NixOS向けの安定版25.11        |
 
 > [!TIP]
 > 最新の安定版を使用したい場合は、Nixパッケージのリポジトリを

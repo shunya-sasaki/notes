@@ -17,7 +17,7 @@ _flake.nix_
 
 home.packages = with pkgs; [
   ...
-  bws 
+  bws
 ];
 ```
 
@@ -51,4 +51,5 @@ bws secret list --output env
 ```
 
 ```
+
 ```

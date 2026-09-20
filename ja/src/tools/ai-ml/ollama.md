@@ -157,18 +157,18 @@ curl http://localhost:11434/api/version
 これらは `ollama serve` の前に設定します。
 全一覧は `ollama serve --help` を実行してください。
 
-| Variable                   | Purpose                                          | Default             |
-| -------------------------- | ------------------------------------------------ | ------------------- |
-| `OLLAMA_HOST`              | サーバーがバインドするアドレス                   | `127.0.0.1:11434`   |
-| `OLLAMA_MODELS`            | モデルの blob を保存するディレクトリ             | `~/.ollama/models`  |
-| `OLLAMA_CONTEXT_LENGTH`    | デフォルトのコンテキスト長                       | VRAM に応じて 4k/32k/256k |
-| `OLLAMA_KEEP_ALIVE`        | モデルをメモリ上に保持する時間                   | `5m`                |
-| `OLLAMA_NUM_PARALLEL`      | 並列リクエストの最大数                           | auto                |
-| `OLLAMA_MAX_LOADED_MODELS` | GPU あたりのロード済みモデルの最大数             | auto                |
-| `OLLAMA_FLASH_ATTENTION`   | flash attention を有効にします                   | off                 |
-| `OLLAMA_KV_CACHE_TYPE`     | K/V キャッシュの量子化タイプ                     | `f16`               |
-| `OLLAMA_NO_CLOUD`          | クラウド推論と Web 検索を無効にします            | off                 |
-| `OLLAMA_DEBUG`             | 追加のデバッグ情報を表示します                   | off                 |
+| Variable                   | Purpose                               | Default                   |
+| -------------------------- | ------------------------------------- | ------------------------- |
+| `OLLAMA_HOST`              | サーバーがバインドするアドレス        | `127.0.0.1:11434`         |
+| `OLLAMA_MODELS`            | モデルの blob を保存するディレクトリ  | `~/.ollama/models`        |
+| `OLLAMA_CONTEXT_LENGTH`    | デフォルトのコンテキスト長            | VRAM に応じて 4k/32k/256k |
+| `OLLAMA_KEEP_ALIVE`        | モデルをメモリ上に保持する時間        | `5m`                      |
+| `OLLAMA_NUM_PARALLEL`      | 並列リクエストの最大数                | auto                      |
+| `OLLAMA_MAX_LOADED_MODELS` | GPU あたりのロード済みモデルの最大数  | auto                      |
+| `OLLAMA_FLASH_ATTENTION`   | flash attention を有効にします        | off                       |
+| `OLLAMA_KV_CACHE_TYPE`     | K/V キャッシュの量子化タイプ          | `f16`                     |
+| `OLLAMA_NO_CLOUD`          | クラウド推論と Web 検索を無効にします | off                       |
+| `OLLAMA_DEBUG`             | 追加のデバッグ情報を表示します        | off                       |
 
 > [!TIP]
 > Ollama を LAN に公開するには `OLLAMA_HOST=0.0.0.0:11434` を設定します。
@@ -252,14 +252,14 @@ ollama cp gemma4 my-gemma
 
 `ollama run` の中では、`/` で始まる行はコマンドとして扱われます。
 
-| Command            | Description                          |
-| ------------------ | ------------------------------------ |
-| `/bye`             | セッションを終了します               |
-| `/?`               | ヘルプを表示します                   |
-| `/set parameter …` | 実行時パラメータを変更します         |
-| `/set system …`    | システムプロンプトを設定します       |
-| `/show info`       | 現在のモデルの詳細を表示します       |
-| `/clear`           | 会話のコンテキストをクリアします     |
+| Command            | Description                              |
+| ------------------ | ---------------------------------------- |
+| `/bye`             | セッションを終了します                   |
+| `/?`               | ヘルプを表示します                       |
+| `/set parameter …` | 実行時パラメータを変更します             |
+| `/set system …`    | システムプロンプトを設定します           |
+| `/show info`       | 現在のモデルの詳細を表示します           |
+| `/clear`           | 会話のコンテキストをクリアします         |
 | `/save <name>`     | セッションを新しいモデルとして保存します |
 
 複数行の入力は `"""` で囲みます。
@@ -300,20 +300,20 @@ ollama run rust-reviewer
 
 サーバーは `http://localhost:11434` で待ち受けます。
 
-| Method | Endpoint        | Description                          |
-| ------ | --------------- | ------------------------------------ |
-| POST   | `/api/generate` | 単一プロンプトの補完                 |
-| POST   | `/api/chat`     | 履歴付きのチャット補完               |
-| POST   | `/api/embed`    | 埋め込みの生成                       |
-| POST   | `/api/create`   | Modelfile からモデルを作成           |
-| POST   | `/api/pull`     | レジストリからモデルを取得           |
-| POST   | `/api/push`     | レジストリにモデルを送信             |
-| POST   | `/api/show`     | モデルの詳細を表示                   |
-| POST   | `/api/copy`     | モデルをコピー                       |
-| DELETE | `/api/delete`   | モデルを削除                         |
-| GET    | `/api/tags`     | インストール済みモデルの一覧         |
-| GET    | `/api/ps`       | 実行中モデルの一覧                   |
-| GET    | `/api/version`  | サーバーのバージョン                 |
+| Method | Endpoint        | Description                  |
+| ------ | --------------- | ---------------------------- |
+| POST   | `/api/generate` | 単一プロンプトの補完         |
+| POST   | `/api/chat`     | 履歴付きのチャット補完       |
+| POST   | `/api/embed`    | 埋め込みの生成               |
+| POST   | `/api/create`   | Modelfile からモデルを作成   |
+| POST   | `/api/pull`     | レジストリからモデルを取得   |
+| POST   | `/api/push`     | レジストリにモデルを送信     |
+| POST   | `/api/show`     | モデルの詳細を表示           |
+| POST   | `/api/copy`     | モデルをコピー               |
+| DELETE | `/api/delete`   | モデルを削除                 |
+| GET    | `/api/tags`     | インストール済みモデルの一覧 |
+| GET    | `/api/ps`       | 実行中モデルの一覧           |
+| GET    | `/api/version`  | サーバーのバージョン         |
 
 ```sh
 curl http://localhost:11434/api/generate -d '{
@@ -405,13 +405,13 @@ curl https://ollama.com/api/web_search \
 サイズは、ほとんどのタグでデフォルトとなっている 4 bit 量子化 (`Q4_K_M`)
 を前提としています。
 
-| VRAM / Unified memory | Practical ceiling         | Good picks                                                                      |
-| --------------------- | ------------------------- | ------------------------------------------------------------------------------- |
-| 8 GB                  | 4B dense                  | `qwen3.5:4b`, `gemma4:e4b`, `phi4-mini`, `lfm2.5:8b` (A1B MoE, 5.2 GB)          |
-| 16 GB                 | 9–14B dense               | `qwen3.5:9b`, `gemma4:12b`, `phi4:14b`                                          |
-| 24–32 GB              | 27–35B、小規模 MoE        | `qwen3-coder:30b`, `qwen3.6:27b`, `gemma4:31b`, `gpt-oss:20b`, `ornith-1.5:35b` |
-| 48–64 GB              | 70B dense、120B MoE       | `gpt-oss:120b`, `nemotron-3-super:120b`                                         |
-| それ以上              | —                         | ハードウェアを買うより `:cloud` タグを使います                                  |
+| VRAM / Unified memory | Practical ceiling   | Good picks                                                                      |
+| --------------------- | ------------------- | ------------------------------------------------------------------------------- |
+| 8 GB                  | 4B dense            | `qwen3.5:4b`, `gemma4:e4b`, `phi4-mini`, `lfm2.5:8b` (A1B MoE, 5.2 GB)          |
+| 16 GB                 | 9–14B dense         | `qwen3.5:9b`, `gemma4:12b`, `phi4:14b`                                          |
+| 24–32 GB              | 27–35B、小規模 MoE  | `qwen3-coder:30b`, `qwen3.6:27b`, `gemma4:31b`, `gpt-oss:20b`, `ornith-1.5:35b` |
+| 48–64 GB              | 70B dense、120B MoE | `gpt-oss:120b`, `nemotron-3-super:120b`                                         |
+| それ以上              | —                   | ハードウェアを買うより `:cloud` タグを使います                                  |
 
 > [!NOTE]
 > MoE (Mixture-of-Experts) モデルは総パラメータ数が大きく表示されますが、
@@ -420,39 +420,39 @@ curl https://ollama.com/api/web_search \
 
 ### By use case
 
-| Use case              | Recommended model                              | Why                                                        |
-| --------------------- | ---------------------------------------------- | ---------------------------------------------------------- |
-| エージェント的コーディング | `qwen3-coder:30b`, `ornith-1.5:35b`         | GB あたりの品質が最良、256K コンテキスト、安定したツール呼び出し |
-| コーディング (最上位層)   | `ornith-1.5:397b`, `glm-5.2:cloud`          | SWE-Bench / Terminal-Bench でオープンウェイト最高水準のスコア |
-| 汎用アシスタント          | `qwen3.6:27b`, `gemma4:12b`                 | GPU 1 枚で強力な総合的推論能力                             |
-| 推論                      | `gpt-oss:20b`, `deepseek-r1`                | 推論の強度を調整可能、chain-of-thought                     |
-| ビジョン / マルチモーダル | `gemma4`, `qwen3.5`, `minicpm-v`            | 画像と文書の理解                                           |
-| OCR / 文書処理            | `glm-ocr`                                   | 複雑なレイアウト向けの専用設計                             |
-| ノート PC / エッジ        | `lfm2.5:8b`, `gemma4:e2b`, `qwen3.5:0.8b`   | CPU や小容量のユニファイドメモリでも高速                   |
-| 埋め込み / RAG            | `embeddinggemma`, `nomic-embed-text`, `bge-m3` | 低コストで高品質なベクトル                              |
+| Use case                   | Recommended model                              | Why                                                              |
+| -------------------------- | ---------------------------------------------- | ---------------------------------------------------------------- |
+| エージェント的コーディング | `qwen3-coder:30b`, `ornith-1.5:35b`            | GB あたりの品質が最良、256K コンテキスト、安定したツール呼び出し |
+| コーディング (最上位層)    | `ornith-1.5:397b`, `glm-5.2:cloud`             | SWE-Bench / Terminal-Bench でオープンウェイト最高水準のスコア    |
+| 汎用アシスタント           | `qwen3.6:27b`, `gemma4:12b`                    | GPU 1 枚で強力な総合的推論能力                                   |
+| 推論                       | `gpt-oss:20b`, `deepseek-r1`                   | 推論の強度を調整可能、chain-of-thought                           |
+| ビジョン / マルチモーダル  | `gemma4`, `qwen3.5`, `minicpm-v`               | 画像と文書の理解                                                 |
+| OCR / 文書処理             | `glm-ocr`                                      | 複雑なレイアウト向けの専用設計                                   |
+| ノート PC / エッジ         | `lfm2.5:8b`, `gemma4:e2b`, `qwen3.5:0.8b`      | CPU や小容量のユニファイドメモリでも高速                         |
+| 埋め込み / RAG             | `embeddinggemma`, `nomic-embed-text`, `bge-m3` | 低コストで高品質なベクトル                                       |
 
 ## Local LLM Model Families (2026)
 
-| Model Family                   | Publisher / Developer        | Country | Ollama Tags                                           | Typical Sizes           | Runs Locally | License                   | Primary Strengths                                         | Recommendation |
-| ------------------------------ | ---------------------------- | ------- | ----------------------------------------------------- | ----------------------- | ------------ | ------------------------- | --------------------------------------------------------- | -------------- |
-| Qwen                           | Alibaba Cloud                | 中国    | `qwen3.5`, `qwen3.6`, `qwen3-coder`                   | 0.8B–480B (Dense & MoE) | Yes          | Apache 2.0 (ほとんどのモデル) | コーディング、推論、最も安定したツール呼び出し        | ★★★★★          |
-| Gemma                          | Google DeepMind              | 英国 / 米国 | `gemma4`, `embeddinggemma`                        | 270M–31B                | Yes          | Gemma License             | 効率的な推論、ビジョン、オーディオ、指示追従             | ★★★★★          |
-| gpt-oss                        | OpenAI                       | 米国    | `gpt-oss`                                             | 20B, 120B (MoE)         | Yes          | Apache 2.0                | 推論強度の調整、長時間のリサーチ                          | ★★★★★          |
-| DeepSeek                       | DeepSeek                     | 中国    | `deepseek-v4-flash`, `deepseek-v4-pro`, `deepseek-r1` | 1.5B–671B (MoE)         | Partial      | MIT                       | プログラミング、chain-of-thought 推論                     | ★★★★★          |
-| Ornith                         | DeepReinforce AI             | 米国    | `ornith`, `ornith-1.5`                                | 9B–397B (Dense & MoE)   | Yes          | MIT                       | 自己改善型のエージェント的コーディング、ツール利用、デバッグ | ★★★★★        |
-| GLM                            | Zhipu AI (Z.ai)              | 中国    | `glm-5.1`, `glm-5.2`, `glm-ocr`                       | 9B–744B (MoE)           | Partial      | MIT / モデルにより異なる  | 長期的な推論、エージェント的コーディング、OCR             | ★★★★★          |
-| Kimi                           | Moonshot AI                  | 中国    | `kimi-k3`, `kimi-k2.7-code`                           | クラウド版とオープン版  | Partial      | Modified MIT              | 長大コンテキストの推論、エージェントのワークフロー        | ★★★★☆          |
-| LFM (Liquid Foundation Models) | Liquid AI                    | 米国    | `lfm2.5:8b`, `lfm2:24b`                               | 350M–24B (A1B/A2B MoE)  | Yes          | LFM Open License          | ハイブリッドアーキテクチャ、エッジ展開、ツール呼び出し    | ★★★★☆          |
-| Nemotron                       | NVIDIA                       | 米国    | `nemotron-3-nano`, `-super`, `-ultra`                 | 4B–120B+                | Partial      | NVIDIA Open Model License | エンタープライズ向け推論、マルチエージェント実行          | ★★★★☆          |
-| Llama                          | Meta                         | 米国    | `llama3.1`, `llama3.2`, `llama4`                      | 1B–405B                 | Yes          | Llama Community License   | 最大のファインチューンエコシステム                        | ★★★★☆          |
-| Mistral                        | Mistral AI                   | フランス | `mistral`, `mistral-nemo`, `mistral-large-3`         | 7B–123B                 | Partial      | Apache 2.0 (多くのモデル) | 効率的な推論、欧州のデータガバナンス                      | ★★★★☆          |
-| Phi                            | Microsoft                    | 米国    | `phi4`, `phi4-mini`                                   | 3.8B–14B                | Yes          | MIT                       | 小規模ながら高性能なモデル                                | ★★★★☆          |
-| MiniMax                        | MiniMax                      | 中国    | `minimax-m2.7`, `minimax-m3`                          | クラウドのみ            | No           | モデルにより異なる        | エージェント的ワークフロー、ビジョン                      | ★★★☆☆          |
-| MiniCPM                        | OpenBMB                      | 中国    | `minicpm-v`                                           | 2B–8B                   | Yes          | Apache 2.0                | オンデバイスの視覚言語処理の効率性                        | ★★★☆☆          |
-| InternLM                       | Shanghai AI Laboratory       | 中国    | `internlm2`                                           | 7B–20B                  | Yes          | Apache 2.0                | コーディング、多言語                                      | ★★★☆☆          |
-| Yi                             | 01.AI                        | 中国    | `yi`                                                  | 6B–34B                  | Yes          | Apache 2.0                | 汎用的な推論                                              | ★★★☆☆          |
-| OLMo                           | Allen Institute for AI (AI2) | 米国    | `olmo2`                                               | 1B–32B                  | Yes          | Apache 2.0                | 完全にオープンな学習パイプライン                          | ★★★☆☆          |
-| SmolLM                         | Hugging Face                 | フランス | `smollm2`                                            | 135M–1.7B               | Yes          | Apache 2.0                | 極小のフットプリント                                      | ★★★☆☆          |
+| Model Family                   | Publisher / Developer        | Country     | Ollama Tags                                           | Typical Sizes           | Runs Locally | License                       | Primary Strengths                                            | Recommendation |
+| ------------------------------ | ---------------------------- | ----------- | ----------------------------------------------------- | ----------------------- | ------------ | ----------------------------- | ------------------------------------------------------------ | -------------- |
+| Qwen                           | Alibaba Cloud                | 中国        | `qwen3.5`, `qwen3.6`, `qwen3-coder`                   | 0.8B–480B (Dense & MoE) | Yes          | Apache 2.0 (ほとんどのモデル) | コーディング、推論、最も安定したツール呼び出し               | ★★★★★          |
+| Gemma                          | Google DeepMind              | 英国 / 米国 | `gemma4`, `embeddinggemma`                            | 270M–31B                | Yes          | Gemma License                 | 効率的な推論、ビジョン、オーディオ、指示追従                 | ★★★★★          |
+| gpt-oss                        | OpenAI                       | 米国        | `gpt-oss`                                             | 20B, 120B (MoE)         | Yes          | Apache 2.0                    | 推論強度の調整、長時間のリサーチ                             | ★★★★★          |
+| DeepSeek                       | DeepSeek                     | 中国        | `deepseek-v4-flash`, `deepseek-v4-pro`, `deepseek-r1` | 1.5B–671B (MoE)         | Partial      | MIT                           | プログラミング、chain-of-thought 推論                        | ★★★★★          |
+| Ornith                         | DeepReinforce AI             | 米国        | `ornith`, `ornith-1.5`                                | 9B–397B (Dense & MoE)   | Yes          | MIT                           | 自己改善型のエージェント的コーディング、ツール利用、デバッグ | ★★★★★          |
+| GLM                            | Zhipu AI (Z.ai)              | 中国        | `glm-5.1`, `glm-5.2`, `glm-ocr`                       | 9B–744B (MoE)           | Partial      | MIT / モデルにより異なる      | 長期的な推論、エージェント的コーディング、OCR                | ★★★★★          |
+| Kimi                           | Moonshot AI                  | 中国        | `kimi-k3`, `kimi-k2.7-code`                           | クラウド版とオープン版  | Partial      | Modified MIT                  | 長大コンテキストの推論、エージェントのワークフロー           | ★★★★☆          |
+| LFM (Liquid Foundation Models) | Liquid AI                    | 米国        | `lfm2.5:8b`, `lfm2:24b`                               | 350M–24B (A1B/A2B MoE)  | Yes          | LFM Open License              | ハイブリッドアーキテクチャ、エッジ展開、ツール呼び出し       | ★★★★☆          |
+| Nemotron                       | NVIDIA                       | 米国        | `nemotron-3-nano`, `-super`, `-ultra`                 | 4B–120B+                | Partial      | NVIDIA Open Model License     | エンタープライズ向け推論、マルチエージェント実行             | ★★★★☆          |
+| Llama                          | Meta                         | 米国        | `llama3.1`, `llama3.2`, `llama4`                      | 1B–405B                 | Yes          | Llama Community License       | 最大のファインチューンエコシステム                           | ★★★★☆          |
+| Mistral                        | Mistral AI                   | フランス    | `mistral`, `mistral-nemo`, `mistral-large-3`          | 7B–123B                 | Partial      | Apache 2.0 (多くのモデル)     | 効率的な推論、欧州のデータガバナンス                         | ★★★★☆          |
+| Phi                            | Microsoft                    | 米国        | `phi4`, `phi4-mini`                                   | 3.8B–14B                | Yes          | MIT                           | 小規模ながら高性能なモデル                                   | ★★★★☆          |
+| MiniMax                        | MiniMax                      | 中国        | `minimax-m2.7`, `minimax-m3`                          | クラウドのみ            | No           | モデルにより異なる            | エージェント的ワークフロー、ビジョン                         | ★★★☆☆          |
+| MiniCPM                        | OpenBMB                      | 中国        | `minicpm-v`                                           | 2B–8B                   | Yes          | Apache 2.0                    | オンデバイスの視覚言語処理の効率性                           | ★★★☆☆          |
+| InternLM                       | Shanghai AI Laboratory       | 中国        | `internlm2`                                           | 7B–20B                  | Yes          | Apache 2.0                    | コーディング、多言語                                         | ★★★☆☆          |
+| Yi                             | 01.AI                        | 中国        | `yi`                                                  | 6B–34B                  | Yes          | Apache 2.0                    | 汎用的な推論                                                 | ★★★☆☆          |
+| OLMo                           | Allen Institute for AI (AI2) | 米国        | `olmo2`                                               | 1B–32B                  | Yes          | Apache 2.0                    | 完全にオープンな学習パイプライン                             | ★★★☆☆          |
+| SmolLM                         | Hugging Face                 | フランス    | `smollm2`                                             | 135M–1.7B               | Yes          | Apache 2.0                    | 極小のフットプリント                                         | ★★★☆☆          |
 
 > [!NOTE]
 > 「Runs Locally: Partial」は、そのファミリーが取得可能なオープンウェイトの

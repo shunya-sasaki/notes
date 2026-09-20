@@ -230,10 +230,10 @@ The following table summarizes the installation options for each tool:
 | bashls (bash language server) |   ✅    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ✅  | ❌  |  ❌   |   ❌   |  ✅  |
 | biome                         |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ✅   |   ❌   |  ✅  |
 | clangd                        |   ✅    |  ✅   | ✅  |  ✅  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
-| cmake-language-server         |    ⚠️    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
+| cmake-language-server         |   ⚠️    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | csharp-ls                     |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ✅   |  ✅  |
-| dprint                        |    ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ✅  |  ✅   |   ❌   |  ✅  |
-| fortls                        |    ⚠️    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
+| dprint                        |   ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ✅  |  ✅   |   ❌   |  ✅  |
+| fortls                        |   ⚠️    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | haskell-language-server       |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
 | markdown-oxide                |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
 | nixd                          |   ✅    |  ❌   | ❌  |  ❌  |    ❌    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
@@ -244,7 +244,7 @@ The following table summarizes the installation options for each tool:
 | roslyn-ls                     |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ✅   |  ✅  |
 | ruff                          |   ✅    |  ✅   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | rust-analyzer                 |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ✅  |
-| stylua                        |    ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
+| stylua                        |   ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
 | tailwindcss-language-server   |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ❌   |   ❌   |  ✅  |
 | taplo                         |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ✅   |   ❌   |  ✅  |
 | ty                            |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |

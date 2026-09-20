@@ -20,11 +20,13 @@
 ## 📦 Install
 
 ---
+
 **Option 1: Install via Homebrew (macOS)**:
 
 ```sh
 brew install gh
 ```
+
 ---
 
 **Option 2: Install via Apt (Linux/Ubuntu)**:

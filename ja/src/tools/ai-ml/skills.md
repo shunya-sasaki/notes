@@ -65,20 +65,20 @@ Skill を探します。
 
 ### Directory conventions per CLI
 
-| Directory Scope | Path | ClaudeCode | Codex | Gemini CLI | GitHub Copilot CLI | OpenCode |
-|---|---|:---:|:---:|:---:|:---:|:---:|
-| **Project** | `.claude/skills/` | ✅ | ✅ | ❌ | ✅ | ✅ |
-| **Project** | `.codex/skills/` | ❌ | ✅ | ❌ | ❌ | ❌ |
-| **Project** | `.gemini/skills/` | ❌ | ❌ | ✅ | ❌ | ❌ |
-| **Project** | `.github/skills/` | ❌ | ❌ | ❌ | ✅ | ❌ |
-| **Project** | `.opencode/skills/` | ❌ | ❌ | ❌ | ❌ | ✅ |
-| **Project** | `.agents/skills/` | ❌ | ✅ | ✅ | ✅ | ✅ |
-| **Home (Global)** | `~/.claude/skills/` | ✅ | ✅ | ❌ | ✅* | ✅ |
-| **Home (Global)** | `~/.codex/skills/` | ❌ | ✅ | ❌ | ❌ | ❌ |
-| **Home (Global)** | `~/.gemini/skills/` | ❌ | ❌ | ✅ | ❌ | ❌ |
-| **Home (Global)** | `~/.copilot/skills/`**| ❌ | ❌ | ❌ | ✅ | ❌ |
-| **Home (Global)** | `~/.config/opencode/skills/`| ❌ | ❌ | ❌ | ❌ | ✅ |
-| **Home (Global)** | `~/.agents/skills/` | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Directory Scope   | Path                         | ClaudeCode | Codex | Gemini CLI | GitHub Copilot CLI | OpenCode |
+| ----------------- | ---------------------------- | :--------: | :---: | :--------: | :----------------: | :------: |
+| **Project**       | `.claude/skills/`            |     ✅     |  ✅   |     ❌     |         ✅         |    ✅    |
+| **Project**       | `.codex/skills/`             |     ❌     |  ✅   |     ❌     |         ❌         |    ❌    |
+| **Project**       | `.gemini/skills/`            |     ❌     |  ❌   |     ✅     |         ❌         |    ❌    |
+| **Project**       | `.github/skills/`            |     ❌     |  ❌   |     ❌     |         ✅         |    ❌    |
+| **Project**       | `.opencode/skills/`          |     ❌     |  ❌   |     ❌     |         ❌         |    ✅    |
+| **Project**       | `.agents/skills/`            |     ❌     |  ✅   |     ✅     |         ✅         |    ✅    |
+| **Home (Global)** | `~/.claude/skills/`          |     ✅     |  ✅   |     ❌     |        ✅*         |    ✅    |
+| **Home (Global)** | `~/.codex/skills/`           |     ❌     |  ✅   |     ❌     |         ❌         |    ❌    |
+| **Home (Global)** | `~/.gemini/skills/`          |     ❌     |  ❌   |     ✅     |         ❌         |    ❌    |
+| **Home (Global)** | `~/.copilot/skills/`**       |     ❌     |  ❌   |     ❌     |         ✅         |    ❌    |
+| **Home (Global)** | `~/.config/opencode/skills/` |     ❌     |  ❌   |     ❌     |         ❌         |    ✅    |
+| **Home (Global)** | `~/.agents/skills/`          |     ❌     |  ✅   |     ✅     |         ✅         |    ✅    |
 
 いくつか注目すべきパターンがあります。
 

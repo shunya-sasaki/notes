@@ -126,6 +126,6 @@ run '~/.tmux/plugins/tpm/tpm'
 
 ## 🚀 Usage
 
-| Command | Description                        |
-| ------- | ---------------------------------- |
-| `tmux`  | tmux セッションを作成して開きます  |
+| Command | Description                       |
+| ------- | --------------------------------- |
+| `tmux`  | tmux セッションを作成して開きます |

@@ -156,7 +156,7 @@ with pkgs; [
   lazygit
   # communication tools
   slack
-  # Development tools 
+  # Development tools
   zellij
   direnv
   # fonts

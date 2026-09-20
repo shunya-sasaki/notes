@@ -86,24 +86,24 @@ LSP では、lint の結果は `textDocument/publishDiagnostics` 通知を通じ
 
 ### Diagnostic severity
 
-| Severity      | Meaning                                                        | Example                           |
-| ------------- | -------------------------------------------------------------- | --------------------------------- |
-| `Error`       | コードが壊れており、正しくコンパイルまたは実行できません       | Syntax error, type mismatch       |
-| `Warning`     | コードは動作しますが、おそらくミスまたは悪い慣行です           | Unused variable, unreachable code |
-| `Information` | 改善のための提案です                                           | Deprecated API usage              |
-| `Hint`        | マイナーなスタイルまたは規約に関する提案です                   | Naming convention violation       |
+| Severity      | Meaning                                                  | Example                           |
+| ------------- | -------------------------------------------------------- | --------------------------------- |
+| `Error`       | コードが壊れており、正しくコンパイルまたは実行できません | Syntax error, type mismatch       |
+| `Warning`     | コードは動作しますが、おそらくミスまたは悪い慣行です     | Unused variable, unreachable code |
+| `Information` | 改善のための提案です                                     | Deprecated API usage              |
+| `Hint`        | マイナーなスタイルまたは規約に関する提案です             | Naming convention violation       |
 
 ### What diagnostics provide
 
 各診断には以下の情報が含まれます:
 
-| Field      | Description                                                |
-| ---------- | ---------------------------------------------------------- |
-| `range`    | 正確な位置（開始/終了の行と列）                            |
-| `severity` | Error、Warning、Information、または Hint                   |
-| `code`     | ルール識別子（例: `no-unused-vars`、`E0308`）              |
-| `source`   | 生成したツール（例: `ruff`、`eslint`）                     |
-| `message`  | 問題の人間が読める説明                                     |
+| Field      | Description                                   |
+| ---------- | --------------------------------------------- |
+| `range`    | 正確な位置（開始/終了の行と列）               |
+| `severity` | Error、Warning、Information、または Hint      |
+| `code`     | ルール識別子（例: `no-unused-vars`、`E0308`） |
+| `source`   | 生成したツール（例: `ruff`、`eslint`）        |
+| `message`  | 問題の人間が読める説明                        |
 
 ## 💡 Completion
 
@@ -134,11 +134,11 @@ LSP では、lint の結果は `textDocument/publishDiagnostics` 通知を通じ
 
 ### Trigger mechanisms
 
-| Trigger            | Description                                                              |
-| ------------------ | ------------------------------------------------------------------------ |
-| Typing             | 識別子を入力すると自動的に補完が表示されます                             |
-| Trigger characters | 特定の文字（例: `.`、`::`、`/`）で補完が呼び出されます                   |
-| Manual invocation  | ショートカット（例: `Ctrl+Space`）で明示的にトリガーされます             |
+| Trigger            | Description                                                  |
+| ------------------ | ------------------------------------------------------------ |
+| Typing             | 識別子を入力すると自動的に補完が表示されます                 |
+| Trigger characters | 特定の文字（例: `.`、`::`、`/`）で補完が呼び出されます       |
+| Manual invocation  | ショートカット（例: `Ctrl+Space`）で明示的にトリガーされます |
 
 ### Resolve
 
@@ -230,10 +230,10 @@ LSP では、lint の結果は `textDocument/publishDiagnostics` 通知を通じ
 | bashls (bash language server) |   ✅    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ✅  | ❌  |  ❌   |   ❌   |  ✅  |
 | biome                         |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ✅   |   ❌   |  ✅  |
 | clangd                        |   ✅    |  ✅   | ✅  |  ✅  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
-| cmake-language-server         |    ⚠️    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
+| cmake-language-server         |   ⚠️    |  ❌   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | csharp-ls                     |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ✅   |  ✅  |
-| dprint                        |    ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ✅  |  ✅   |   ❌   |  ✅  |
-| fortls                        |    ⚠️    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
+| dprint                        |   ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ✅  |  ✅   |   ❌   |  ✅  |
+| fortls                        |   ⚠️    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | haskell-language-server       |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
 | markdown-oxide                |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
 | nixd                          |   ✅    |  ❌   | ❌  |  ❌  |    ❌    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ❌  |
@@ -244,7 +244,7 @@ LSP では、lint の結果は `textDocument/publishDiagnostics` 通知を通じ
 | roslyn-ls                     |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ✅   |  ✅  |
 | ruff                          |   ✅    |  ✅   | ❌  |  ✅  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |
 | rust-analyzer                 |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ❌   |   ❌   |  ✅  |
-| stylua                        |    ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
+| stylua                        |   ⚠️    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ❌  |  ✅   |   ❌   |  ✅  |
 | tailwindcss-language-server   |   ✅    |  ❌   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ❌   |   ❌   |  ✅  |
 | taplo                         |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ✅  | ❌  |  ✅   |   ❌   |  ✅  |
 | ty                            |   ✅    |  ✅   | ❌  |  ❌  |    ✅    | ✅  | ❌  | ✅  |  ❌   |   ❌   |  ✅  |

@@ -101,10 +101,10 @@ uv run zensical new
 + └── zensical.toml
 ```
 
-| Path                 | Description                                          |
-| -------------------- | ---------------------------------------------------- |
-| `zensical.toml`      | プロジェクトの設定ファイルです。                     |
-| `docs/`              | サイトの Markdown ソースです。                       |
+| Path                 | Description                                                     |
+| -------------------- | --------------------------------------------------------------- |
+| `zensical.toml`      | プロジェクトの設定ファイルです。                                |
+| `docs/`              | サイトの Markdown ソースです。                                  |
 | `.github/workflows/` | GitHub Pages に公開するための GitHub Actions ワークフローです。 |
 
 > [!NOTE]
@@ -130,11 +130,11 @@ uv run zensical serve
 
 プレビューサーバーはソースを監視し、ブラウザを自動的にリロードします。
 
-| Option          | Short | Description                                            |
-| --------------- | ----- | ------------------------------------------------------ |
-| `--config-file` | `-f`  | 別の設定ファイルを使用します。                         |
-| `--dev-addr`    | `-a`  | 別のアドレスにバインドします (例: `localhost:8080`)。  |
-| `--open`        | `-o`  | デフォルトのブラウザでプレビューを開きます。           |
+| Option          | Short | Description                                           |
+| --------------- | ----- | ----------------------------------------------------- |
+| `--config-file` | `-f`  | 別の設定ファイルを使用します。                        |
+| `--dev-addr`    | `-a`  | 別のアドレスにバインドします (例: `localhost:8080`)。 |
+| `--open`        | `-o`  | デフォルトのブラウザでプレビューを開きます。          |
 
 > [!NOTE]
 > コマンドを実行した後、ウェブブラウザで `http://localhost:8000` に
@@ -152,11 +152,11 @@ uv run zensical build
 すべてのコンテンツをコンパイルして、静的サイトを `site` ディレクトリに
 出力します。
 
-| Option          | Short | Description                              |
-| --------------- | ----- | ---------------------------------------- |
-| `--config-file` | `-f`  | 別の設定ファイルを使用します。           |
+| Option          | Short | Description                                |
+| --------------- | ----- | ------------------------------------------ |
+| `--config-file` | `-f`  | 別の設定ファイルを使用します。             |
 | `--clean`       | `-c`  | ビルド前にビルドキャッシュをクリアします。 |
-| `--strict`      | `-s`  | strict モードを有効にします。            |
+| `--strict`      | `-s`  | strict モードを有効にします。              |
 
 > [!TIP]
 > Zensical は設定ファイルを `zensical.toml`、`mkdocs.yml`、
@@ -186,15 +186,15 @@ repo_name = "user/repo"
 edit_uri = "edit/main/docs/"
 ```
 
-| Setting              | Description                                              |
-| -------------------- | -------------------------------------------------------- |
-| `site_name`          | サイトの名前です。この設定は必須です。                   |
-| `site_url`           | サイトの正規 URL です。                                  |
-| `site_description`   | HTML の head で使用される説明です。                      |
-| `docs_dir`           | Markdown ソースのディレクトリです。デフォルトは `docs` です。 |
+| Setting              | Description                                                    |
+| -------------------- | -------------------------------------------------------------- |
+| `site_name`          | サイトの名前です。この設定は必須です。                         |
+| `site_url`           | サイトの正規 URL です。                                        |
+| `site_description`   | HTML の head で使用される説明です。                            |
+| `docs_dir`           | Markdown ソースのディレクトリです。デフォルトは `docs` です。  |
 | `site_dir`           | 生成されるサイトのディレクトリです。デフォルトは `site` です。 |
-| `use_directory_urls` | URL をディレクトリ形式でレンダリングするかどうかです。   |
-| `dev_addr`           | プレビューサーバーのアドレスです。                       |
+| `use_directory_urls` | URL をディレクトリ形式でレンダリングするかどうかです。         |
+| `dev_addr`           | プレビューサーバーのアドレスです。                             |
 
 ### Navigation
 
@@ -235,16 +235,16 @@ features = [
 ]
 ```
 
-| Feature               | Description                                                  |
-| --------------------- | ------------------------------------------------------------ |
-| `navigation.instant`  | シングルページアプリのように XHR でページを読み込みます。    |
-| `navigation.tabs`     | トップレベルのセクションをタブとして表示します。             |
-| `navigation.sections` | サイドバーでセクションをグループとして表示します。           |
-| `navigation.indexes`  | ページをセクションに直接紐付けます。                         |
-| `navigation.path`     | 現在のページのパンくずリストを表示します。                   |
-| `navigation.top`      | トップに戻るボタンを表示します。                             |
-| `toc.follow`          | 目次を現在のアンカーまでスクロールします。                   |
-| `toc.integrate`       | 目次をサイドバーに統合します。                               |
+| Feature               | Description                                               |
+| --------------------- | --------------------------------------------------------- |
+| `navigation.instant`  | シングルページアプリのように XHR でページを読み込みます。 |
+| `navigation.tabs`     | トップレベルのセクションをタブとして表示します。          |
+| `navigation.sections` | サイドバーでセクションをグループとして表示します。        |
+| `navigation.indexes`  | ページをセクションに直接紐付けます。                      |
+| `navigation.path`     | 現在のページのパンくずリストを表示します。                |
+| `navigation.top`      | トップに戻るボタンを表示します。                          |
+| `toc.follow`          | 目次を現在のアンカーまでスクロールします。                |
+| `toc.integrate`       | 目次をサイドバーに統合します。                            |
 
 > [!TIP]
 > `variant` 設定はテーマの外観を選択します。
